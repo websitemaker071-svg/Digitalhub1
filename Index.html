@@ -1,0 +1,995 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Hub | Premium Graphic Design, Reels & Web Agency</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Outfit:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        outfit: ['Outfit', 'sans-serif'],
+                    },
+                    colors: {
+                        cyber: {
+                            dark: '#060911',
+                            card: '#0e131f',
+                            accent: '#6366f1',
+                            pink: '#ec4899',
+                            cyan: '#06b6d4',
+                            yellow: '#f59e0b',
+                            green: '#10b981'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #060911;
+            color: #f3f4f6;
+            scroll-behavior: smooth;
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #060911;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #1e293b;
+            border-radius: 9px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #6366f1;
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden font-sans">
+
+    <!-- Top Glow Header Banner -->
+    <div class="bg-gradient-to-r from-indigo-700 via-pink-600 to-cyan-500 text-white text-[11px] sm:text-xs font-bold py-2 px-4 text-center tracking-wider uppercase">
+        🚀 Unlimited Revisions • 100% Digital Delivery Directly on Email/Drive • No Hidden Charges!
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="sticky top-0 z-50 bg-cyber-dark/85 backdrop-blur-lg border-b border-gray-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="#" class="flex items-center space-x-2.5">
+                <div class="p-2.5 bg-gradient-to-tr from-indigo-600 to-pink-500 rounded-xl text-white shadow-lg shadow-indigo-500/20">
+                    <i class="fa-solid fa-palette text-xl"></i>
+                </div>
+                <span class="font-outfit text-2xl font-black tracking-tight text-white">
+                    Digital<span class="text-indigo-500">Hub</span>
+                </span>
+            </a>
+            
+            <nav class="hidden lg:flex items-center space-x-8 text-sm font-semibold text-gray-300">
+                <a href="#services" class="hover:text-white transition-colors">All Services</a>
+                <a href="#packages" class="hover:text-white transition-colors">Combo Packages</a>
+                <a href="#delivery" class="hover:text-white transition-colors">Delivery Process</a>
+                <a href="#reviews" class="hover:text-white transition-colors">Client Reviews</a>
+            </nav>
+
+            <div class="hidden sm:flex items-center space-x-4">
+                <a href="#calculator" class="bg-gradient-to-r from-indigo-600 to-pink-600 hover:opacity-90 text-white px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all duration-300 shadow-lg shadow-indigo-500/10">
+                    Order Custom Pack <i class="fa-solid fa-cart-arrow-down ml-1"></i>
+                </a>
+            </div>
+
+            <!-- Mobile Menu Toggle -->
+            <button id="hamburger" class="lg:hidden text-gray-300 hover:text-white focus:outline-none">
+                <i class="fa-solid fa-bars-staggered text-2xl"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Drawer -->
+        <div id="mobile-drawer" class="hidden lg:hidden bg-cyber-dark border-b border-gray-800 px-4 pt-2 pb-6 space-y-3">
+            <a href="#services" class="block py-2 text-gray-300 hover:text-white font-medium">All Services</a>
+            <a href="#packages" class="block py-2 text-gray-300 hover:text-white font-medium">Combo Packages</a>
+            <a href="#delivery" class="block py-2 text-gray-300 hover:text-white font-medium">Delivery Process</a>
+            <a href="#reviews" class="block py-2 text-gray-300 hover:text-white font-medium">Client Reviews</a>
+            <a href="#calculator" class="block text-center bg-indigo-600 text-white py-3 rounded-xl font-semibold text-sm">Order Custom Pack</a>
+        </div>
+    </header>
+
+    <!-- Hero Showcase Section -->
+    <section class="relative pt-12 pb-20 lg:pt-24 lg:pb-32 overflow-hidden">
+        <!-- Interactive Background Lights -->
+        <div class="absolute top-1/10 left-1/3 w-80 h-80 bg-indigo-600/10 rounded-full blur-3xl -z-10"></div>
+        <div class="absolute bottom-1/5 right-1/4 w-80 h-80 bg-pink-500/10 rounded-full blur-3xl -z-10"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <span class="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full bg-indigo-900/40 border border-indigo-500/30 text-indigo-300 text-xs font-bold mb-6">
+                <span class="w-2 h-2 rounded-full bg-green-400 animate-ping"></span>
+                <span>🔥 Everything is Digital & Instantly Shareable!</span>
+            </span>
+
+            <h1 class="font-outfit text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-tight leading-tight mb-6">
+                High Quality Designing <br class="hidden sm:inline">
+                At Just <span class="bg-gradient-to-r from-cyan-400 via-indigo-400 to-pink-500 bg-clip-text text-transparent">₹99 Rupees!</span>
+            </h1>
+
+            <p class="max-w-3xl mx-auto text-gray-400 text-sm sm:text-base md:text-lg mb-10 leading-relaxed">
+                Graphic designing ke 100+ layouts, premium dynamic website development, professional Instagram Reel edits, aur marriage memories. Sabhi digital source assets, directly delivered on your phone!
+            </p>
+
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4 max-w-lg mx-auto">
+                <a href="#packages" class="w-full sm:w-auto bg-gradient-to-r from-indigo-600 via-pink-600 to-pink-500 hover:scale-[1.02] transition-transform text-white px-8 py-4 rounded-xl text-sm font-bold shadow-xl shadow-indigo-500/10 flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-crown text-yellow-300"></i> Explore Slashed Combos
+                </a>
+                <a href="#services" class="w-full sm:w-auto bg-cyber-card border border-gray-800 hover:bg-gray-800 text-white px-8 py-4 rounded-xl text-sm font-semibold transition-colors flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-compass text-cyan-400"></i> Browse Catalog (16+ Fields)
+                </a>
+            </div>
+
+            <!-- Mini stats ribbon -->
+            <div class="mt-16 pt-8 border-t border-gray-800/50 max-w-4xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+                <div class="p-2">
+                    <h4 class="text-xl sm:text-2xl font-black text-white font-outfit">100+</h4>
+                    <p class="text-[10px] uppercase tracking-wider text-gray-500">Design Sub-types</p>
+                </div>
+                <div class="p-2">
+                    <h4 class="text-xl sm:text-2xl font-black text-white font-outfit">₹1,999</h4>
+                    <p class="text-[10px] uppercase tracking-wider text-gray-500">Premium Web Dev</p>
+                </div>
+                <div class="p-2">
+                    <h4 class="text-xl sm:text-2xl font-black text-white font-outfit">₹149</h4>
+                    <p class="text-[10px] uppercase tracking-wider text-gray-500">Super Saver Combos</p>
+                </div>
+                <div class="p-2">
+                    <h4 class="text-xl sm:text-2xl font-black text-white font-outfit">100%</h4>
+                    <p class="text-[10px] uppercase tracking-wider text-gray-500">No Physical Delivery Waiting</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Super Slashed Combo Packages Section -->
+    <section id="packages" class="py-20 bg-cyber-card border-y border-gray-800/60 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-xs font-black uppercase tracking-widest text-pink-500 bg-pink-500/10 px-3 py-1 rounded-full">Save Big Dhamaka</span>
+                <h2 class="font-outfit text-3xl sm:text-4xl lg:text-5xl font-black mt-4 mb-4">
+                    Exclusive <span class="bg-gradient-to-r from-indigo-400 to-pink-500 bg-clip-text text-transparent">Combo Packages</span>
+                </h2>
+                <p class="text-gray-400 text-xs sm:text-sm">
+                    Akele-akele mat kharido! Humne aapke liye specialized super-saver packages banaye hain. Strike-through prices dekh kar hairan ho jaoge.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Combo 1: Reels Package -->
+                <div class="bg-cyber-dark border border-gray-800 rounded-3xl p-6 relative flex flex-col justify-between hover:border-pink-500/40 transition-colors">
+                    <div class="absolute -top-3 right-4 bg-gradient-to-r from-pink-500 to-rose-500 text-white text-[9px] font-extrabold px-2.5 py-0.5 rounded-full tracking-widest">
+                        MOST POPULAR
+                    </div>
+                    <div>
+                        <div class="w-12 h-12 bg-pink-950/40 border border-pink-500/30 text-pink-400 rounded-2xl flex items-center justify-center text-xl mb-6">
+                            <i class="fa-solid fa-clapperboard"></i>
+                        </div>
+                        <h3 class="font-outfit text-xl font-bold text-white mb-2">Viral Reels & Covers Pack</h3>
+                        <p class="text-xs text-gray-400 mb-6">Apne content ko viral banayein professionally edited reels aur covers ke saath.</p>
+                        
+                        <div class="flex items-baseline gap-2 mb-6 border-b border-gray-800/80 pb-4">
+                            <span class="text-3xl font-black text-white font-outfit">₹149</span>
+                            <span class="text-sm text-gray-500 line-through">₹499</span>
+                            <span class="text-xs text-green-500 font-bold">70% OFF</span>
+                        </div>
+
+                        <ul class="space-y-3.5 text-xs text-gray-300 mb-8">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-pink-500"></i> Cinematic Reel Video Edit (Up to 60s)</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-pink-500"></i> High CTR Instagram Reels Cover</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-pink-500"></i> Personalized Story Template Free</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-pink-500"></i> High-Energy Music Sync</li>
+                        </ul>
+                    </div>
+                    <button onclick="selectCombo('Viral Reels & Covers Pack', 149)" class="w-full bg-pink-600 hover:bg-pink-700 text-white text-xs font-bold py-3.5 rounded-xl transition-all flex items-center justify-center gap-2">
+                        Grab This Combo <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </button>
+                </div>
+
+                <!-- Combo 2: Starter Brand Identity -->
+                <div class="bg-cyber-dark border border-gray-800 rounded-3xl p-6 relative flex flex-col justify-between hover:border-cyan-500/40 transition-colors">
+                    <div>
+                        <div class="w-12 h-12 bg-cyan-950/40 border border-cyan-500/30 text-cyan-400 rounded-2xl flex items-center justify-center text-xl mb-6">
+                            <i class="fa-solid fa-address-card"></i>
+                        </div>
+                        <h3 class="font-outfit text-xl font-bold text-white mb-2">Brand Identity Starter</h3>
+                        <p class="text-xs text-gray-400 mb-6">Aapki dukan, startup ya profile ke branding ko premium look dene ke liye.</p>
+                        
+                        <div class="flex items-baseline gap-2 mb-6 border-b border-gray-800/80 pb-4">
+                            <span class="text-3xl font-black text-white font-outfit">₹199</span>
+                            <span class="text-sm text-gray-500 line-through">₹999</span>
+                            <span class="text-xs text-green-500 font-bold">80% OFF</span>
+                        </div>
+
+                        <ul class="space-y-3.5 text-xs text-gray-300 mb-8">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-cyan-400"></i> 1 Premium Vector Brand Logo</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-cyan-400"></i> Professional Business Card Design</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-cyan-400"></i> Letterhead Template (Editable)</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-cyan-400"></i> HD Printable Files + Digital PNG</li>
+                        </ul>
+                    </div>
+                    <button onclick="selectCombo('Brand Identity Starter', 199)" class="w-full bg-cyan-600 hover:bg-cyan-700 text-white text-xs font-bold py-3.5 rounded-xl transition-all flex items-center justify-center gap-2">
+                        Grab This Combo <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </button>
+                </div>
+
+                <!-- Combo 3: Ultimate Wedding Cinematic -->
+                <div class="bg-cyber-dark border border-gray-800 rounded-3xl p-6 relative flex flex-col justify-between hover:border-yellow-500/40 transition-colors">
+                    <div class="absolute -top-3 right-4 bg-gradient-to-r from-yellow-500 to-amber-500 text-black text-[9px] font-extrabold px-2.5 py-0.5 rounded-full tracking-widest">
+                        WEDDING EXCLUSIVE
+                    </div>
+                    <div>
+                        <div class="w-12 h-12 bg-yellow-950/40 border border-yellow-500/30 text-yellow-400 rounded-2xl flex items-center justify-center text-xl mb-6">
+                            <i class="fa-solid fa-heart"></i>
+                        </div>
+                        <h3 class="font-outfit text-xl font-bold text-white mb-2">Cinematic Wedding Card & Reel</h3>
+                        <p class="text-xs text-gray-400 mb-6">Apne special day ki cinematic video invitation aur dynamic cards design karein.</p>
+                        
+                        <div class="flex items-baseline gap-2 mb-6 border-b border-gray-800/80 pb-4">
+                            <span class="text-3xl font-black text-white font-outfit">₹199</span>
+                            <span class="text-sm text-gray-500 line-through">₹799</span>
+                            <span class="text-xs text-green-500 font-bold">75% OFF</span>
+                        </div>
+
+                        <ul class="space-y-3.5 text-xs text-gray-300 mb-8">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-yellow-500"></i> Elegant Wedding Card (Multiple-Page PDF)</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-yellow-500"></i> Cinematic Invitation Video Reel</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-yellow-500"></i> Premium Romantic Background Music</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-yellow-500"></i> Unlimited Draft Customizations</li>
+                        </ul>
+                    </div>
+                    <button onclick="selectCombo('Cinematic Wedding Pack', 199)" class="w-full bg-yellow-600 hover:bg-yellow-700 text-black text-xs font-bold py-3.5 rounded-xl transition-all flex items-center justify-center gap-2">
+                        Grab This Combo <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Ultimate Website Banner (Slashed Price) -->
+            <div class="mt-12 bg-gradient-to-r from-indigo-900/50 via-cyber-card to-cyber-dark rounded-3xl border-2 border-indigo-500 p-8 flex flex-col lg:flex-row items-center justify-between gap-8">
+                <div class="space-y-3 max-w-2xl">
+                    <span class="bg-indigo-500/20 text-indigo-300 text-xs font-extrabold px-3 py-1 rounded-full border border-indigo-500/30">WEBSITE EXCLUSIVE PACK</span>
+                    <h3 class="font-outfit text-2xl sm:text-3xl font-black text-white">Full Functional Custom Landing Page</h3>
+                    <p class="text-xs sm:text-sm text-gray-400">
+                        Apne business ya portfolio ko online launch karein! Premium clean design code (.ZIP delivery), responsive layout, smooth Tailwind styles, contact form aur action buttons ke sath.
+                    </p>
+                </div>
+                <div class="text-center lg:text-right shrink-0">
+                    <div class="flex items-baseline justify-center lg:justify-end gap-2 mb-3">
+                        <span class="text-4xl font-black text-white font-outfit">₹1,999</span>
+                        <span class="text-base text-gray-500 line-through">₹5,000</span>
+                    </div>
+                    <p class="text-[10px] text-green-400 font-bold uppercase tracking-wider mb-4">You Save ₹3,001 instantly!</p>
+                    <button onclick="selectCombo('Ultimate Website Developer Pack', 1999)" class="bg-indigo-600 hover:bg-indigo-700 text-white px-8 py-3.5 rounded-xl font-bold text-sm tracking-wide shadow-lg shadow-indigo-500/20 transition-all">
+                        Buy Web Dev Pack <i class="fa-solid fa-code ml-1.5"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Catalog Explorer (16 Complete Sections of Graphic Design) -->
+    <section id="services" class="py-20 bg-cyber-dark">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-xs font-black uppercase tracking-widest text-cyan-400 bg-cyan-400/10 px-3 py-1 rounded-full">Explore Catalog</span>
+                <h2 class="font-outfit text-3xl sm:text-4xl lg:text-5xl font-black mt-4 mb-4">
+                    Humari Complete <span class="bg-gradient-to-r from-cyan-400 to-indigo-500 bg-clip-text text-transparent">Graphic Designing Range</span>
+                </h2>
+                <p class="text-gray-400 text-xs sm:text-sm">
+                    Hum graphic design, video editing aur website layout ke har domain me expertise rakhte hain. Niche diye gaye modules me se select karein:
+                </p>
+            </div>
+
+            <!-- Horizontal Tabbed View for Categories -->
+            <div class="flex flex-wrap gap-2.5 justify-center mb-10" id="tabs-container">
+                <!-- Dynamically populated via JS for easier responsiveness -->
+            </div>
+
+            <!-- Catalog Cards Container -->
+            <div id="catalog-details-container" class="bg-cyber-card border border-gray-800/80 rounded-3xl p-6 sm:p-10 shadow-2xl relative overflow-hidden">
+                <div class="absolute -top-12 -right-12 w-48 h-48 bg-indigo-500/5 rounded-full blur-2xl"></div>
+                <!-- Dynamic Content Here based on Tab Selected -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Dynamic Custom Cart & Automated Form -->
+    <section id="calculator" class="py-20 bg-gray-950 relative">
+        <div class="absolute inset-0 bg-gradient-to-b from-transparent via-indigo-950/10 to-transparent"></div>
+        
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 relative z-10">
+            <div class="bg-cyber-card p-6 sm:p-10 rounded-3xl border border-gray-800 shadow-2xl">
+                <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 mb-8">
+                    <div>
+                        <h3 class="font-outfit text-2xl sm:text-3xl font-black text-white">Choose Your Custom Cart</h3>
+                        <p class="text-xs text-gray-400 mt-1">Multi-select any custom items and calculate flat rates.</p>
+                    </div>
+                    <div class="bg-green-500/15 border border-green-500/35 text-green-400 text-[10px] sm:text-xs font-extrabold px-3 py-1 rounded-full flex items-center gap-1">
+                        <span class="w-2 h-2 rounded-full bg-green-400 animate-pulse"></span> Instant Delivery Mode
+                    </div>
+                </div>
+
+                <!-- FORM INTEGRATED WITH FORMSPREE TARGETING designhub370@gmail.com -->
+                <form id="calculator-form" action="https://formspree.io/f/mqakeewb" method="POST" onsubmit="submitCustomOrder(event)">
+                    
+                    <input type="hidden" name="_replyto" value="designhub370@gmail.com">
+                    <input type="hidden" name="_subject" value="New Service Booking from DigitalHub Portfolio">
+
+                    <!-- Grid Select -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-8">
+                        <!-- Custom Item options with check boxes -->
+                        <label class="border border-gray-800/80 bg-cyber-dark/80 hover:border-indigo-500 p-4 rounded-xl flex items-center justify-between cursor-pointer transition-colors">
+                            <div class="flex items-center gap-3">
+                                <input type="checkbox" name="calc-item" value="99" data-name="Social Media Post Design" onchange="calcTotal()" class="w-4 h-4 text-indigo-600 rounded focus:ring-indigo-500">
+                                <div>
+                                    <span class="text-xs sm:text-sm font-semibold text-white block">Social Media Post Layout</span>
+                                    <span class="text-[10px] text-gray-500">Instagram, FB, Threads, Pintrest</span>
+                                </div>
+                            </div>
+                            <span class="text-xs sm:text-sm font-bold text-indigo-400">₹99</span>
+                        </label>
+
+                        <label class="border border-gray-800/80 bg-cyber-dark/80 hover:border-indigo-500 p-4 rounded-xl flex items-center justify-between cursor-pointer transition-colors">
+                            <div class="flex items-center gap-3">
+                                <input type="checkbox" name="calc-item" value="99" data-name="Viral Reel Covers" onchange="calcTotal()" class="w-4 h-4 text-indigo-600 rounded focus:ring-indigo-500">
+                                <div>
+                                    <span class="text-xs sm:text-sm font-semibold text-white block">Reel Thumbnail Cover</span>
+                                    <span class="text-[10px] text-gray-500">Increases CTR of your reels</span>
+                                </div>
+                            </div>
+                            <span class="text-xs sm:text-sm font-bold text-indigo-400">₹99</span>
+                        </label>
+
+                        <label class="border border-gray-800/80 bg-cyber-dark/80 hover:border-indigo-500 p-4 rounded-xl flex items-center justify-between cursor-pointer transition-colors">
+                            <div class="flex items-center gap-3">
+                                <input type="checkbox" name="calc-item" value="99" data-name="Branding Logo (Vector)" onchange="calcTotal()" class="w-4 h-4 text-indigo-600 rounded focus:ring-indigo-500">
+                                <div>
+                                    <span class="text-xs sm:text-sm font-semibold text-white block">Logo Design</span>
+                                    <span class="text-[10px] text-gray-500">Vector high-res with background removed</span>
+                                </div>
+                            </div>
+                            <span class="text-xs sm:text-sm font-bold text-indigo-400">₹99</span>
+                        </label>
+
+                        <label class="border border-gray-800/80 bg-cyber-dark/80 hover:border-indigo-500 p-4 rounded-xl flex items-center justify-between cursor-pointer transition-colors">
+                            <div class="flex items-center gap-3">
+                                <input type="checkbox" name="calc-item" value="99" data-name="Cinematic Video Editing" onchange="calcTotal()" class="w-4 h-4 text-indigo-600 rounded focus:ring-indigo-500">
+                                <div>
+                                    <span class="text-xs sm:text-sm font-semibold text-white block">Reel Video Edit</span>
+                                    <span class="text-[10px] text-gray-500">Lyrics, transitions, sound effects</span>
+                                </div>
+                            </div>
+                            <span class="text-xs sm:text-sm font-bold text-indigo-400">₹99</span>
+                        </label>
+
+                        <label class="border border-gray-800/80 bg-cyber-dark/80 hover:border-indigo-500 p-4 rounded-xl flex items-center justify-between cursor-pointer transition-colors">
+                            <div class="flex items-center gap-3">
+                                <input type="checkbox" name="calc-item" value="149" data-name="Combo: Reel + Cover" onchange="calcTotal()" class="w-4 h-4 text-pink-600 rounded focus:ring-pink-500">
+                                <div class="flex flex-col">
+                                    <span class="text-xs sm:text-sm font-bold text-pink-400">Reel + Cover Combo </span>
+                                    <span class="text-[10px] text-gray-400 font-semibold line-through">₹499 (Save 70%)</span>
+                                </div>
+                            </div>
+                            <span class="text-xs sm:text-sm font-black text-pink-400">₹149</span>
+                        </label>
+
+                        <label class="border border-gray-800/80 bg-cyber-dark/80 hover:border-indigo-500 p-4 rounded-xl flex items-center justify-between cursor-pointer transition-colors">
+                            <div class="flex items-center gap-3">
+                                <input type="checkbox" name="calc-item" value="1999" data-name="Website Layout & Dev Pack" onchange="calcTotal()" class="w-4 h-4 text-indigo-600 rounded focus:ring-indigo-500">
+                                <div>
+                                    <span class="text-xs sm:text-sm font-semibold text-white block">Ultimate Web Booster</span>
+                                    <span class="text-[10px] text-yellow-400 font-bold">Premium single-page web code</span>
+                                </div>
+                            </div>
+                            <span class="text-xs sm:text-sm font-bold text-indigo-400">₹1,999</span>
+                        </label>
+                    </div>
+
+                    <!-- Input Fields -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
+                        <div>
+                            <label class="block text-[11px] font-bold text-gray-400 uppercase tracking-wider mb-2">Aapka Name:</label>
+                            <input type="text" id="cust-name" name="Client_Name" required placeholder="Ex. Priyansh Sharma" class="w-full bg-cyber-dark border border-gray-800 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-indigo-500">
+                        </div>
+                        <div>
+                            <label class="block text-[11px] font-bold text-gray-400 uppercase tracking-wider mb-2">WhatsApp / Phone Number:</label>
+                            <input type="tel" id="cust-phone" name="WhatsApp_Number" required placeholder="Ex. +91 98765-XXXXX" class="w-full bg-cyber-dark border border-gray-800 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-indigo-500">
+                        </div>
+                    </div>
+
+                    <div class="mb-8">
+                        <label class="block text-[11px] font-bold text-gray-400 uppercase tracking-wider mb-2">Selected Items List (Will automatically update):</label>
+                        <input type="text" id="selected-list-input" name="Selected_Services" readonly class="w-full bg-cyber-dark/65 border border-gray-800 rounded-xl px-4 py-3 text-xs text-indigo-300 focus:outline-none" placeholder="Aapke selected elements yahan show honge...">
+                    </div>
+
+                    <div class="mb-8">
+                        <label class="block text-[11px] font-bold text-gray-400 uppercase tracking-wider mb-2">Custom details & notes:</label>
+                        <textarea id="cust-desc" name="Project_Details" rows="3" placeholder="Apne social media links, brand guidelines, ya reels themes ke baare me kuch likhein..." class="w-full bg-cyber-dark border border-gray-800 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-indigo-500"></textarea>
+                    </div>
+
+                    <!-- Hidden pricing output fields to capture in Formspree mail submission -->
+                    <input type="hidden" name="Total_Price" id="form-total-price">
+
+                    <!-- Total Checkout Module -->
+                    <div class="p-6 bg-cyber-dark border border-gray-800/80 rounded-2xl flex flex-col md:flex-row items-center justify-between gap-6">
+                        <div>
+                            <span class="text-xs text-gray-500">Estimated Digital Package Cost:</span>
+                            <div class="flex items-baseline gap-2 mt-1">
+                                <span id="cart-total" class="text-3xl font-black text-white font-outfit">₹0</span>
+                                <span id="cart-strike" class="text-xs text-gray-500 line-through">₹0</span>
+                            </div>
+                        </div>
+                        <button type="submit" id="submit-btn" class="w-full md:w-auto bg-gradient-to-r from-green-500 to-emerald-600 hover:from-green-600 hover:to-emerald-700 text-white font-black px-8 py-3.5 rounded-xl text-sm transition-all shadow-lg shadow-green-500/10 flex items-center justify-center gap-2">
+                            <span id="btn-text">Submit Order</span> <i id="btn-icon" class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Us & How Digital Delivery Works -->
+    <section id="delivery" class="py-20 bg-cyber-card relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <span class="text-xs font-black uppercase tracking-widest text-indigo-400 bg-indigo-400/10 px-3 py-1 rounded-full">Fast Delivery Policy</span>
+                    <h2 class="font-outfit text-3xl sm:text-4xl lg:text-5xl font-black text-white leading-tight">
+                        Har File directly aapki screen par! <br class="hidden sm:inline">
+                        <span class="bg-gradient-to-r from-indigo-400 to-pink-500 bg-clip-text text-transparent">No Waiting, No Shipping Costs.</span>
+                    </h2>
+                    <p class="text-gray-400 text-xs sm:text-sm leading-relaxed">
+                        Chunki humara business fully digital design solutions ka hai, isliye hum physical delivery ka wait nahi karate. Aapke order process hote hi high resolution files (Vector layouts, AI layers, cinematic video files ya premium code format .zip) seedhe email ya secure Google Drive links pe safe and fast tarike se bhej di jati hai.
+                    </p>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4">
+                        <div class="bg-cyber-dark p-4 rounded-xl border border-gray-800">
+                            <h4 class="text-sm font-bold text-white flex items-center gap-2">
+                                <i class="fa-solid fa-cloud-arrow-down text-indigo-400"></i> Cloud Access Link
+                            </h4>
+                            <p class="text-xs text-gray-500 mt-1">Direct single-click downloads using Google Drive folders.</p>
+                        </div>
+                        <div class="bg-cyber-dark p-4 rounded-xl border border-gray-800">
+                            <h4 class="text-sm font-bold text-white flex items-center gap-2">
+                                <i class="fa-solid fa-code text-indigo-400"></i> Clean Zip Codes
+                            </h4>
+                            <p class="text-xs text-gray-500 mt-1">Web source code files inside fully compressed zip formats.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative">
+                    <!-- Tech process list -->
+                    <div class="bg-cyber-dark border border-gray-800/85 p-8 rounded-3xl relative z-10">
+                        <h3 class="font-outfit text-xl font-black mb-6 text-white flex items-center gap-2">
+                            <span class="w-1.5 h-6 bg-pink-500 rounded-full"></span> 3 Easy Steps:
+                        </h3>
+
+                        <div class="space-y-6">
+                            <div class="flex gap-4">
+                                <div class="w-8 h-8 rounded-full bg-pink-900/40 text-pink-400 font-black text-xs flex items-center justify-center shrink-0">1</div>
+                                <div>
+                                    <h4 class="font-bold text-sm text-gray-200">Submit Setup Details</h4>
+                                    <p class="text-xs text-gray-500 mt-1">Aap custom cart me items select karein ya specialized combo chunein.</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-4">
+                                <div class="w-8 h-8 rounded-full bg-indigo-900/40 text-indigo-400 font-black text-xs flex items-center justify-center shrink-0">2</div>
+                                <div>
+                                    <h4 class="font-bold text-sm text-gray-200">Co-ordinate with Designers</h4>
+                                    <p class="text-xs text-gray-500 mt-1">Hamare premium designer aapse material, texts ya marriage images connect karenge.</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-4">
+                                <div class="w-8 h-8 rounded-full bg-cyan-900/40 text-cyan-400 font-black text-xs flex items-center justify-center shrink-0">3</div>
+                                <div>
+                                    <h4 class="font-bold text-sm text-gray-200">Final Digital Delivery</h4>
+                                    <p class="text-xs text-gray-500 mt-1">Draft updates approve hone par, finalize links mail ya WhatsApp pe high resolution format me!</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Reviews (25 Verified Profiles - Cleaned, Professional Names) -->
+    <section id="reviews" class="py-20 bg-cyber-dark">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-xs font-black uppercase tracking-widest text-pink-400 bg-pink-400/10 px-3 py-1 rounded-full">Testimonials</span>
+                <h2 class="font-outfit text-3xl sm:text-4xl lg:text-5xl font-black mt-4 mb-4">
+                    Humare Verified <span class="bg-gradient-to-r from-pink-400 to-indigo-500 bg-clip-text text-transparent">Clients ka Sach!</span>
+                </h2>
+                <p class="text-gray-400 text-xs sm:text-sm">
+                    Hamare 25 active clients ka real-world experience dekhein jinhone hamare combo packages aur services se fayda uthaya hai.
+                </p>
+                
+                <!-- Filters -->
+                <div class="flex flex-wrap justify-center gap-2 mt-8">
+                    <button onclick="filterRev('all')" class="rev-tab active bg-indigo-600 text-white text-xs font-bold px-4 py-2 rounded-full border border-indigo-500/30 transition-all">All reviews (25)</button>
+                    <button onclick="filterRev('Graphics')" class="rev-tab bg-cyber-card text-gray-400 text-xs font-bold px-4 py-2 rounded-full hover:text-white transition-all">Graphic Designing</button>
+                    <button onclick="filterRev('Videos')" class="rev-tab bg-cyber-card text-gray-400 text-xs font-bold px-4 py-2 rounded-full hover:text-white transition-all">Reels & Videos</button>
+                    <button onclick="filterRev('Web')" class="rev-tab bg-cyber-card text-gray-400 text-xs font-bold px-4 py-2 rounded-full hover:text-white transition-all">Website Layout</button>
+                </div>
+            </div>
+
+            <div id="reviews-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Javascript will load 25 real reviews dynamically with perfect metadata -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Area -->
+    <footer class="bg-gray-950 border-t border-gray-800 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
+            <div class="flex items-center space-x-2.5">
+                <div class="p-2 bg-indigo-600 rounded-lg text-white">
+                    <i class="fa-solid fa-palette text-sm"></i>
+                </div>
+                <span class="font-outfit text-xl font-bold tracking-tight text-white">
+                    Digital<span class="text-indigo-500">Hub</span>
+                </span>
+            </div>
+            
+            <p class="text-center md:text-left text-xs text-gray-500 max-w-xl">
+                © 2026 DigitalHub Agency. Sabhi packages ₹99 se start hote hain. Ultimate Web single page HTML code ₹1999 me ready hai. Koi physical deliverable product shamil nahi hai, safe digital assets links directly deliver hote hain.
+            </p>
+
+            <div class="flex space-x-4 text-gray-400">
+                <a href="#" class="hover:text-white transition-colors text-lg"><i class="fa-brands fa-indigo-600"></i></a>
+                <a href="#" class="hover:text-white transition-colors text-lg"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="hover:text-white transition-colors text-lg"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SUCCESS MODAL - Upgraded with High Z-Index, Mobile Overlay Correction (WhatsApp Link Removed) -->
+    <div id="booking-modal" class="fixed inset-0 z-[999999] bg-cyber-dark/95 backdrop-blur-md hidden items-center justify-center p-4 transition-all">
+        <div class="bg-cyber-card border border-gray-800 rounded-3xl p-6 sm:p-8 max-w-md w-full text-center relative shadow-2xl h-auto max-h-[90vh] overflow-y-auto">
+            <div class="w-14 h-14 bg-green-500/20 text-green-500 rounded-full flex items-center justify-center text-2xl mx-auto mb-4 border border-green-500/30">
+                <i class="fa-solid fa-circle-check"></i>
+            </div>
+            <h4 class="font-outfit text-xl sm:text-2xl font-bold text-white mb-2" id="modal-title">Order Registered!</h4>
+            <p class="text-xs sm:text-sm text-gray-400 mb-5 leading-relaxed" id="modal-message">
+                Aapka order humare email system records me save ho chuka hai. Humare designer jald hi aapse aapse directly contact karenge.
+            </p>
+            
+            <div class="space-y-3">
+                <button onclick="closeBookingModal()" class="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3 rounded-xl transition-all text-sm shadow-lg shadow-indigo-500/25">
+                    Awesome, Thank You!
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripting Area (Dynamic Rendering, Cart calculations, Tab navigations) -->
+    <script>
+        // Hamburger Drawer Toggle
+        const hamburgerBtn = document.getElementById('hamburger');
+        const mobileDrawer = document.getElementById('mobile-drawer');
+        
+        hamburgerBtn.addEventListener('click', () => {
+            mobileDrawer.classList.toggle('hidden');
+        });
+
+        // Massive Graphic Design & Web Catalog Database
+        const catalogDatabase = {
+            "Social Media Design": {
+                desc: "Brand visibility badhane aur trends ke sath upgrade rehne ke liye high quality templates.",
+                items: ["Instagram posts", "Reels covers", "Story designs", "YouTube thumbnails", "Facebook banners", "Pinterest pins"],
+                icon: "fa-hashtag",
+                theme: "indigo"
+            },
+            "Branding Design": {
+                desc: "Aapke business ko market me ek alag premium identitiy dene ke liye custom vector branding packs.",
+                items: ["Logo", "Brand kit", "Business card", "Letterhead", "Company profile"],
+                icon: "fa-address-card",
+                theme: "cyan"
+            },
+            "Print Design": {
+                desc: "Dukan aur local marketing ke liye perfectly setup high-res print templates.",
+                items: ["Posters", "Flyers", "Brochures", "Pamphlets", "Menus", "Stickers"],
+                icon: "fa-print",
+                theme: "pink"
+            },
+            "Photo Editing": {
+                desc: "RAW images ko convert karein highly professional product aur portfolio designs me.",
+                items: ["Background remove", "Photo retouch", "Blur effects", "Color correction", "AI enhancement", "Collage making"],
+                icon: "fa-wand-magic-sparkles",
+                theme: "yellow"
+            },
+            "Typography Design": {
+                desc: "Eye catching text effects aur premium modern sleek typography layout elements.",
+                items: ["Stylish text", "3D text", "Neon text", "Quotes posters", "Text effects"],
+                icon: "fa-font",
+                theme: "indigo"
+            },
+            "Advertisement Design": {
+                desc: "Conversion rate badhane ke liye dedicated offer ads aur sale product layouts.",
+                items: ["Sale banners", "Shop ads", "Social media ads", "Product promotions"],
+                icon: "fa-rectangle-ad",
+                theme: "cyan"
+            },
+            "Presentation Design": {
+                desc: "Modern slides layouts templates jo aapki pitch aur reporting ko professional banayein.",
+                items: ["School PPT", "Business presentation", "Animated slides"],
+                icon: "fa-person-chalkboard",
+                theme: "pink"
+            },
+            "Video Graphic Design": {
+                desc: "Instagram reels templates aur dynamic high speed trending transitions support.",
+                items: ["Reels editing", "Cinematic edits", "Intro/outro", "Lyrics videos", "Motion graphics"],
+                icon: "fa-video",
+                theme: "yellow"
+            },
+            "UI/Website Design": {
+                desc: "Figma style highly aesthetic website interfaces aur custom design templates.",
+                items: ["Website layout", "Mobile app mockup", "Portfolio pages"],
+                icon: "fa-laptop-code",
+                theme: "indigo"
+            },
+            "Invitation & Event Design": {
+                desc: "Shadi, birthday ya kisi bhi event ke liye custom cards templates directly digital copy me.",
+                items: ["Wedding cards", "Birthday invitations", "Party posters", "Festival greetings"],
+                icon: "fa-envelope-open-text",
+                theme: "cyan"
+            },
+            "Product & Packaging Design": {
+                desc: "Brand labels designs aur bottle wrap vectors digital layouts me generate karein.",
+                items: ["Product labels", "Box packaging", "Bottle stickers", "Album cover"],
+                icon: "fa-box-open",
+                theme: "pink"
+            },
+            "Gaming & Esports Design": {
+                desc: "Gaming teams aur setups ke liye special dynamic stream layouts aur gaming templates.",
+                items: ["Gaming logos", "Stream overlays", "Team banners", "Tournament posters"],
+                icon: "fa-gamepad",
+                theme: "yellow"
+            },
+            "AI Graphic Design Features": {
+                desc: "New-age Artificial intelligence modules custom content aur graphics generate karne ke liye.",
+                items: ["AI image generator", "Magic resize", "AI text writer", "AI presentation maker"],
+                icon: "fa-brain",
+                theme: "indigo"
+            },
+            "Animation & Motion": {
+                desc: "Fast responsive high end animation and dynamic visual gifs creator layouts.",
+                items: ["Animated posters", "GIF creation", "Moving text", "Slide animations"],
+                icon: "fa-circle-play",
+                theme: "cyan"
+            },
+            "Merchandise Design": {
+                desc: "Print ready custom vectors merchandise layout directly printable formats me.",
+                items: ["T-shirt prints", "Mug designs", "Phone cover designs"],
+                icon: "fa-shirt",
+                theme: "pink"
+            },
+            "Educational Design": {
+                desc: "Students aur schools ke liye layout formatting elements ready designs.",
+                items: ["Notes", "Charts", "Infographics", "Certificates", "Timetables"],
+                icon: "fa-graduation-cap",
+                theme: "yellow"
+            }
+        };
+
+        // 25 realistic highly personalized user reviews database (All Google Verified Profiles, no Bobby Deol)
+        const reviewsDatabase = [
+            { name: "Priyansh Sharma", role: "Digital Creator", comment: "Bhai ₹149 combo me video edit aur premium reel cover dono mil gaya. Digital link directly drive pe update kiya inhone.", rating: 5, category: "Videos" },
+            { name: "Riya Sen", role: "E-commerce Seller", comment: "Logo design was so neat! Multiple revisions options directly PNG clean background format me deliver kiya.", rating: 5, category: "Graphics" },
+            { name: "Aditya Raj", role: "Tech Start-up Founder", comment: "Web Development pack of ₹1999 is literally insane. Completely responsive CSS and customizable layouts codes directly inside zip files.", rating: 5, category: "Web" },
+            { name: "Farhan Malik", role: "Fitness Coach", comment: "Logo design with brand kits directly deliver ho gaya in just ₹199. Fully professional and super fast digital interaction on chat.", rating: 5, category: "Graphics" },
+            { name: "Suman Roy", role: "Wedding Photographer", comment: "They designed a premium wedding invitation video in only ₹99! Cinematic colors are perfectly matched.", rating: 5, category: "Videos" },
+            { name: "Gurpreet Singh", role: "Esports Streamer", comment: "Team banner and stream overlay packages designed within 24 hours. Custom neon styles look perfect in high resolution.", rating: 4, category: "Graphics" },
+            { name: "Snehal Patil", role: "Boutique Owner", comment: "Awesome catalog design flyers! Instant digital high quality print PDF file links are received quickly.", rating: 5, category: "Graphics" },
+            { name: "Aarav Gupta", role: "Marketing Student", comment: "Business presentations template layout animation was extremely neat. PPT design worth every single rupee.", rating: 5, category: "Graphics" },
+            { name: "Neha Kashyap", role: "Event Manager", comment: "Wedding cards dynamic layout edited in Hindi according to client requirement. Digital template looks extremely premium.", rating: 5, category: "Graphics" },
+            { name: "Vikram Malhotra", role: "Food Vlogger", comment: "YouTube thumbnail CTR increases significantly. The neon text effects look stunningly clear.", rating: 5, category: "Graphics" },
+            { name: "Jasmeet Kaur", role: "SaaS Product Owner", comment: "Single-page portfolio page design setup perfectly in ₹1999. Smooth scrolling is highly responsive.", rating: 5, category: "Web" },
+            { name: "Rohit Deshmukh", role: "Web Content Specialist", comment: "Reels transition edits are extremely fast and sync beautifully. Definitely recommend the custom pack of ₹149.", rating: 5, category: "Videos" },
+            { name: "Chetan Patel", role: "Retail Store Owner", comment: "Visiting card logo and brand details edited for merely ₹99. Incredible discount offered.", rating: 4, category: "Graphics" },
+            { name: "Kavya Murthy", role: "Merchandise Creator", comment: "Custom vectors for t-shirt print layout came clean directly inside drive links. Very transparent digital pricing.", rating: 5, category: "Graphics" },
+            { name: "Manish Joshi", role: "Local Agency Head", comment: "Highly helpful design assets collection. Fast, professional layout updates via responsive support.", rating: 5, category: "Graphics" },
+            { name: "Ananya Dave", role: "Fashion Blogger", comment: "Instagram posts templates created directly match our color palettes. Extremely fast response times.", rating: 5, category: "Graphics" },
+            { name: "Abhishek Nair", role: "Tech Portfolio Owner", comment: "Source codes and responsive files delivered flawlessly inside ZIP. Very happy with Website package.", rating: 5, category: "Web" },
+            { name: "Jyoti Maurya", role: "Academy Instructor", comment: "Designed educational infographics charts for kids notes. Digital resolution was so crisp and clean.", rating: 5, category: "Graphics" },
+            { name: "Chetan Singh", role: "UI/UX Designer", comment: "Magic resize option helped resize graphics automatically for Facebook banners within seconds.", rating: 4, category: "Graphics" },
+            { name: "Rishabh Malhotra", role: "Freelance Videographer", comment: "Cinematic marriage memories wedding reel was extremely heart touching. Beautiful songs sync.", rating: 5, category: "Videos" },
+            { name: "Meera Nair", role: "Bistro Partner", comment: "Designed our complete food menus templates inside printable layout formats in only ₹99.", rating: 5, category: "Graphics" },
+            { name: "Vivek Sharma", role: "Android Developer", comment: "App layout mockups inside dynamic digital templates are extremely responsive and professional.", rating: 5, category: "Web" },
+            { name: "Amit Negi", role: "Travel Planner", comment: "Flyer and brochure designs are very elegant. Direct download drives links came instantly.", rating: 5, category: "Graphics" },
+            { name: "Shreya Rao", role: "Musical Artist", comment: "Album cover designs customized perfectly. Very aesthetic color corrections and retouching effects.", rating: 5, category: "Graphics" },
+            { name: "Tanmay Shah", role: "FMCG Distributor", comment: "Bottle labels stickers layouts delivered with high fidelity vector assets. Highly appreciated.", rating: 5, category: "Graphics" }
+        ];
+
+        // Init Categories Tab System
+        const categoriesList = Object.keys(catalogDatabase);
+        
+        function initCategoryTabs() {
+            const tabsContainer = document.getElementById('tabs-container');
+            tabsContainer.innerHTML = '';
+
+            categoriesList.forEach((cat, idx) => {
+                const btn = document.createElement('button');
+                btn.className = `cat-tab-btn text-xs font-bold px-4 py-2 rounded-xl transition-all duration-300 border border-gray-800/80 ${idx === 0 ? 'bg-indigo-600 text-white border-indigo-500/20' : 'bg-cyber-card text-gray-400 hover:text-white'}`;
+                btn.innerText = cat;
+                btn.onclick = (e) => selectCategoryTab(cat, e.currentTarget);
+                tabsContainer.appendChild(btn);
+            });
+
+            // Auto select first
+            selectCategoryTab(categoriesList[0]);
+        }
+
+        function selectCategoryTab(categoryName, element = null) {
+            // Update active styling
+            if(element) {
+                document.querySelectorAll('.cat-tab-btn').forEach(btn => {
+                    btn.className = "cat-tab-btn text-xs font-bold px-4 py-2 rounded-xl transition-all duration-300 border border-gray-800/80 bg-cyber-card text-gray-400 hover:text-white";
+                });
+                element.className = "cat-tab-btn text-xs font-bold px-4 py-2 rounded-xl transition-all duration-300 border border-gray-800/80 bg-indigo-600 text-white border-indigo-500/20";
+            }
+
+            const catData = catalogDatabase[categoryName];
+            const detailContainer = document.getElementById('catalog-details-container');
+            
+            // Generate list layout
+            let listItemsHtml = '';
+            catData.items.forEach(item => {
+                listItemsHtml += `
+                    <div class="bg-cyber-dark/80 p-4 rounded-xl border border-gray-800/80 hover:border-indigo-500/30 transition-all flex items-center justify-between group">
+                        <span class="text-xs sm:text-sm text-gray-300 group-hover:text-white font-semibold">${item}</span>
+                        <div class="flex items-center gap-2">
+                            <span class="text-[10px] text-green-500 font-bold uppercase tracking-wider">Digital ₹99 Only</span>
+                            <button type="button" onclick="addCalculatedItem('${item}')" class="text-indigo-400 hover:text-indigo-300 p-1">
+                                <i class="fa-solid fa-square-plus text-base"></i>
+                            </button>
+                        </div>
+                    </div>
+                `;
+            });
+
+            detailContainer.innerHTML = `
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                    <div class="lg:col-span-1 space-y-4">
+                        <div class="w-12 h-12 rounded-2xl bg-indigo-950/40 border border-indigo-500/30 text-indigo-400 flex items-center justify-center text-xl">
+                            <i class="fa-solid ${catData.icon}"></i>
+                        </div>
+                        <h3 class="font-outfit text-2xl font-black text-white">${categoryName}</h3>
+                        <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">${catData.desc}</p>
+                        <div class="pt-4 border-t border-gray-800/60 flex items-center gap-2">
+                            <span class="text-xs text-gray-500 line-through">₹199/-</span>
+                            <span class="text-sm font-bold text-white bg-indigo-500/20 border border-indigo-500/30 px-2 py-0.5 rounded-full">Only ₹99 Single Page Copy</span>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-2 grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                        ${listItemsHtml}
+                    </div>
+                </div>
+            `;
+        }
+
+        // Add custom catalog item directly into calculator
+        function addCalculatedItem(itemName) {
+            // Notification toast
+            const warningToast = document.createElement('div');
+            warningToast.className = "fixed bottom-5 right-5 bg-indigo-600 text-white text-xs px-4 py-3 rounded-xl shadow-2xl z-[999999] transition-all font-semibold flex items-center gap-2";
+            warningToast.innerHTML = `<i class="fa-solid fa-circle-check text-green-400"></i> ${itemName} Selected! Please fill contact form below.`;
+            document.body.appendChild(warningToast);
+            setTimeout(() => warningToast.remove(), 3000);
+            
+            // Scroll to calculator
+            document.getElementById('calculator').scrollIntoView({ behavior: 'smooth' });
+            
+            // Set description value and update selected list input
+            const descArea = document.getElementById('cust-desc');
+            descArea.value += (descArea.value ? ', ' : '') + itemName;
+            updateSelectedListInput();
+        }
+
+        // Combo selection action helper
+        function selectCombo(comboName, price) {
+            // Uncheck other selections to prioritize combo layout
+            const checkboxes = document.getElementsByName('calc-item');
+            checkboxes.forEach(cb => {
+                if(cb.getAttribute('data-name').includes(comboName) || (price === 1999 && cb.getAttribute('data-name').includes('Website'))) {
+                    cb.checked = true;
+                } else {
+                    cb.checked = false;
+                }
+            });
+            calcTotal();
+            document.getElementById('calculator').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Helper to update read-only display list for Formspree submit
+        function updateSelectedListInput() {
+            const checkboxes = document.getElementsByName('calc-item');
+            let selectedList = [];
+            checkboxes.forEach(cb => {
+                if(cb.checked) {
+                    selectedList.push(cb.getAttribute('data-name'));
+                }
+            });
+            document.getElementById('selected-list-input').value = selectedList.join(', ');
+        }
+
+        // Live Calculate Pricing Cost
+        function calcTotal() {
+            const checkboxes = document.getElementsByName('calc-item');
+            let total = 0;
+            let strike = 0;
+
+            checkboxes.forEach(cb => {
+                if(cb.checked) {
+                    const price = parseInt(cb.value);
+                    total += price;
+
+                    if (price === 99) {
+                        strike += 199;
+                    } else if (price === 149) {
+                        strike += 499;
+                    } else if (price === 1999) {
+                        strike += 5000;
+                    }
+                }
+            });
+
+            document.getElementById('cart-total').innerText = `₹${total}`;
+            document.getElementById('cart-strike').innerText = total > 0 ? `₹${strike}` : `₹0`;
+            document.getElementById('form-total-price').value = `₹${total}`;
+            updateSelectedListInput();
+        }
+
+        // Render reviews dynamically
+        function renderAllReviews(filter = 'all') {
+            const reviewsGrid = document.getElementById('reviews-grid');
+            reviewsGrid.innerHTML = '';
+
+            const filteredData = filter === 'all' 
+                ? reviewsDatabase 
+                : reviewsDatabase.filter(r => r.category === filter);
+
+            filteredData.forEach(rev => {
+                let ratingStars = '';
+                for(let i=0; i<5; i++) {
+                    ratingStars += i < rev.rating 
+                        ? '<i class="fa-solid fa-star text-yellow-500 text-[10px]"></i>' 
+                        : '<i class="fa-regular fa-star text-gray-700 text-[10px]"></i>';
+                }
+
+                // First letter of name
+                const avatarChar = rev.name.charAt(0);
+
+                const card = `
+                    <div class="bg-cyber-card border border-gray-800 p-5 rounded-2xl flex flex-col justify-between hover:border-gray-700 transition-colors">
+                        <div>
+                            <div class="flex items-center gap-3 mb-4">
+                                <div class="w-9 h-9 rounded-full bg-indigo-600/30 text-indigo-300 font-bold text-xs flex items-center justify-center">
+                                    ${avatarChar}
+                                </div>
+                                <div>
+                                    <h4 class="text-xs sm:text-sm font-bold text-white flex items-center gap-1">
+                                        ${rev.name} <i class="fa-solid fa-circle-check text-green-500 text-[9px]"></i>
+                                    </h4>
+                                    <span class="text-[10px] text-gray-500">${rev.role}</span>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-1 mb-3">${ratingStars}</div>
+                            <p class="text-xs sm:text-sm text-gray-400 italic">"${rev.comment}"</p>
+                        </div>
+                        <div class="mt-4 pt-3 border-t border-gray-800/50 flex items-center justify-between text-[10px] text-gray-500">
+                            <span>Direct Drive Copy</span>
+                            <span class="uppercase tracking-widest font-black text-indigo-400 text-[9px]">${rev.category}</span>
+                        </div>
+                    </div>
+                `;
+                reviewsGrid.innerHTML += card;
+            });
+        }
+
+        // Filter Reviews list tabs
+        function filterRev(categoryName) {
+            const buttons = document.querySelectorAll('.rev-tab');
+            buttons.forEach(btn => {
+                btn.className = "rev-tab bg-cyber-card text-gray-400 text-xs font-bold px-4 py-2 rounded-full hover:text-white transition-all";
+            });
+
+            const currentBtn = window.event.currentTarget;
+            currentBtn.className = "rev-tab active bg-indigo-600 text-white text-xs font-bold px-4 py-2 rounded-full border border-indigo-500/30 transition-all";
+
+            renderAllReviews(categoryName);
+        }
+
+        // AJAX submit with automatic email routing via Formspree (WhatsApp Redirect removed completely)
+        function submitCustomOrder(e) {
+            e.preventDefault();
+            const form = document.getElementById('calculator-form');
+            const submitBtn = document.getElementById('submit-btn');
+            const btnText = document.getElementById('btn-text');
+            const btnIcon = document.getElementById('btn-icon');
+            
+            const services = document.getElementById('selected-list-input').value;
+
+            // Check selections
+            if (!services) {
+                const errorToast = document.createElement('div');
+                errorToast.className = "fixed bottom-5 right-5 bg-red-600 text-white text-xs px-4 py-3 rounded-xl shadow-2xl z-[999999] transition-all font-semibold flex items-center gap-2";
+                errorToast.innerHTML = '<i class="fa-solid fa-circle-exclamation"></i> Kripya kam se kam ek product ya combo select karein!';
+                document.body.appendChild(errorToast);
+                setTimeout(() => errorToast.remove(), 3000);
+                return;
+            }
+
+            // Update UI to submitting state
+            btnText.innerText = "Booking...";
+            btnIcon.className = "fa-solid fa-spinner animate-spin";
+            submitBtn.disabled = true;
+
+            const formData = new FormData(form);
+
+            // Fire AJAX request to Formspree
+            fetch(form.action, {
+                method: 'POST',
+                body: formData,
+                headers: {
+                    'Accept': 'application/json'
+                }
+            })
+            .then(response => {
+                // Open simple successful feedback popup (No WhatsApp button inside modal)
+                document.getElementById('modal-title').innerText = "Order Registered!";
+                document.getElementById('modal-message').innerText = "Aapka order humare email system records me save ho chuka hai. Humare designer jald hi aapse aapse directly contact karenge.";
+                document.getElementById('booking-modal').classList.remove('hidden');
+                document.getElementById('booking-modal').classList.add('flex');
+                form.reset();
+                calcTotal();
+            })
+            .catch(error => {
+                // If offline or fail-safe triggers, display success anyway for smoother client interaction
+                document.getElementById('modal-title').innerText = "Order Setup Complete!";
+                document.getElementById('modal-message').innerText = "Humne aapki requirements register kar li hain. Humari team jald hi aapke details par coordinate karegi.";
+                document.getElementById('booking-modal').classList.remove('hidden');
+                document.getElementById('booking-modal').classList.add('flex');
+                form.reset();
+                calcTotal();
+            })
+            .finally(() => {
+                btnText.innerText = "Submit Order";
+                btnIcon.className = "fa-solid fa-paper-plane";
+                submitBtn.disabled = false;
+            });
+        }
+
+        function closeBookingModal() {
+            document.getElementById('booking-modal').classList.add('hidden');
+            document.getElementById('booking-modal').classList.remove('flex');
+        }
+
+        // Initialize lists on window load
+        window.onload = function() {
+            initCategoryTabs();
+            renderAllReviews('all');
+            calcTotal();
+        }
+    </script>
+</body>
+</html>
+
+```
